@@ -1,5 +1,5 @@
-import { redirect } from "next/navigation";
+import { RootLocaleRedirect } from "./root-locale-redirect";
 
 export default function RootFallbackPage() {
-  redirect("/pt");
+  return <RootLocaleRedirect />;
 }
