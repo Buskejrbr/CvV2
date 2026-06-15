@@ -8,9 +8,10 @@ import {
   MonitorSmartphone,
 } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
+import { useTranslations } from "next-intl";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { TechBadge } from "@/components/ui/TechBadge";
-import { clientProjects, type ClientProject } from "@/data/projects";
+import { clientProjects } from "@/data/projects";
 
 const visualStyles = {
   health: {
@@ -33,7 +34,7 @@ const visualStyles = {
   },
 };
 
-function ProjectPreview({ project }: { project: ClientProject }) {
+function ProjectPreview({ project }: { project: (typeof clientProjects)[number] }) {
   const style = visualStyles[project.visual];
   const PreviewIcon = style.icon;
 
@@ -75,10 +76,13 @@ function ProjectPreview({ project }: { project: ClientProject }) {
   );
 }
 
-function ClientProjectCard({ project, index }: { project: ClientProject; index: number }) {
+function ClientProjectCard({ project, index }: { project: (typeof clientProjects)[number]; index: number }) {
   const reduceMotion = useReducedMotion();
+  const t = useTranslations("ClientProjects");
   const style = visualStyles[project.visual];
   const Icon = style.icon;
+  const highlights = t.raw(`projects.${project.id}.highlights`) as string[];
+  const tags = t.raw(`projects.${project.id}.tags`) as string[];
 
   return (
     <motion.article
@@ -99,7 +103,7 @@ function ClientProjectCard({ project, index }: { project: ClientProject; index: 
               </span>
               <div>
                 <p className={`font-mono text-[10px] uppercase tracking-[0.2em] ${style.accent}`}>
-                  {project.category}
+                  {t(`projects.${project.id}.category`)}
                 </p>
                 <h3 className="mt-1 text-2xl font-semibold tracking-[-0.03em] text-white">
                   {project.title}
@@ -107,16 +111,16 @@ function ClientProjectCard({ project, index }: { project: ClientProject; index: 
               </div>
             </div>
             <span className="rounded-full border border-blue-300/15 bg-blue-400/[0.08] px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-blue-100">
-              Projeto real
+              {t("real")}
             </span>
           </div>
 
           <p className="mt-6 text-sm leading-7 text-slate-400 sm:text-base">
-            {project.description}
+            {t(`projects.${project.id}.description`)}
           </p>
 
           <div className="mt-6 grid gap-2 sm:grid-cols-2">
-            {project.highlights.map((highlight) => (
+            {highlights.map((highlight) => (
               <span key={highlight} className="flex items-center gap-2 text-xs text-slate-300">
                 <span className="grid size-5 shrink-0 place-items-center rounded-full bg-blue-500/10 text-blue-300">
                   <Check size={12} />
@@ -127,7 +131,7 @@ function ClientProjectCard({ project, index }: { project: ClientProject; index: 
           </div>
 
           <div className="mt-7 flex flex-wrap gap-1.5">
-            {project.tags.map((tag) => (
+            {tags.map((tag) => (
               <TechBadge key={tag} className="px-2.5 py-1 text-[10px]">
                 {tag}
               </TechBadge>
@@ -137,7 +141,7 @@ function ClientProjectCard({ project, index }: { project: ClientProject; index: 
           <div className="mt-8 flex items-center justify-between border-t border-white/[0.07] pt-5">
             <span className="hidden items-center gap-2 text-xs text-slate-600 sm:flex">
               <MonitorSmartphone size={14} />
-              Interface, conteúdo e publicação
+              {t("delivery")}
             </span>
             <a
               href={project.url}
@@ -145,7 +149,7 @@ function ClientProjectCard({ project, index }: { project: ClientProject; index: 
               rel="noreferrer"
               className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-slate-950 transition hover:-translate-y-0.5 hover:bg-blue-100"
             >
-              Ver site <ArrowUpRight size={16} />
+              {t("view")} <ArrowUpRight size={16} />
             </a>
           </div>
         </div>
@@ -155,13 +159,15 @@ function ClientProjectCard({ project, index }: { project: ClientProject; index: 
 }
 
 export function ClientProjectsSection() {
+  const t = useTranslations("ClientProjects");
+
   return (
     <section id="projetos" className="section-atmosphere section-atmosphere-purple py-24 sm:py-32">
       <div className="section-shell">
         <SectionHeader
-          eyebrow="Entregas reais"
-          title="Projetos para clientes"
-          description="Algumas entregas reais que desenvolvi para negócios locais, unindo interface, responsividade, organização de conteúdo, WhatsApp, SEO básico e publicação."
+          eyebrow={t("eyebrow")}
+          title={t("title")}
+          description={t("description")}
         />
         <div className="space-y-6">
           {clientProjects.map((project, index) => (

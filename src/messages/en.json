@@ -1,0 +1,172 @@
+{
+  "Metadata": {
+    "title": "João Buske | Software, Cloud and Data",
+    "description": "Portfolio of João Buske, a software development student focused on C#, Python, SQL, Cloud and Data.",
+    "socialDescription": "Projects, studies and the journey of a developer in training."
+  },
+  "Navigation": {
+    "aria": "Main navigation",
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "courses": "Courses",
+    "contact": "Contact",
+    "resume": "Resume",
+    "downloadResume": "Download resume",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "Language": {"label": "Select language", "pt": "Português", "en": "English", "es": "Español"},
+  "Intro": {"label": "João Buske · Portfolio", "words": ["Learning.", "Building.", "Evolving."]},
+  "Hero": {
+    "availability": "Open to internship and junior opportunities",
+    "greeting": "Hello, I am",
+    "title": "João Vitor Buske",
+    "subtitle": "A developer in training passionate about C#, Python, Cloud and Data.",
+    "description": "Building a foundation in software, SQL, Cloud and Data Engineering. I also develop interfaces when needed, always learning, practicing and improving.",
+    "projects": "View projects",
+    "resume": "Resume",
+    "profile": "Profile / 01",
+    "role": "Developer in training",
+    "status": "In development",
+    "mindset": "Learning by doing, one project at a time.",
+    "location": "Brazil",
+    "opportunities": "Open to opportunities",
+    "nextSection": "Go to the next section"
+  },
+  "Journey": {
+    "eyebrow": "Where the curiosity began",
+    "title": "My story with technology started through games.",
+    "description": "Before I understood programming, I was already exploring systems, settings and scripts out of curiosity.",
+    "closing": "I do not know everything, and I do not want to pretend otherwise. I am building a solid foundation and using practical projects to truly learn and discover the professional path that fits me best.",
+    "items": {
+      "minecraft": {"title": "Minecraft", "subtitle": "Mods and servers", "text": "Creating and editing mods, configuring servers and testing possibilities was my first practical contact with logic and systems."},
+      "roblox": {"title": "Roblox", "subtitle": "First contact with Lua", "text": "Curiosity turned into code when I began understanding scripts and how small rules could bring entire experiences to life."},
+      "gta": {"title": "GTA V", "subtitle": "Scripts and technical curiosity", "text": "Exploring servers and scripts expanded my interest in automation, architecture and everything that happens behind an interface."},
+      "now": {"title": "Now", "subtitle": "A career under construction", "text": "Today I study C#, Python, SQL, Cloud and Data, using real projects to learn and understand where I can create the most value."}
+    }
+  },
+  "About": {
+    "eyebrow": "About me",
+    "title": "Curiosity, practice and a career being built.",
+    "paragraphs": [
+      "I study Systems Analysis and Development. I have completed the coursework and only the extension projects remain. I am interested in software, back-end, cloud, data and automation.",
+      "My main preferences today are C# and Python, but I am open to an internship or junior opportunity that helps me grow and better understand which path to follow.",
+      "I also have practical web experience with HTML and CSS, complemented by React, Next.js, TypeScript and Tailwind CSS. I have used this foundation to deliver institutional websites for local businesses, always focusing on clarity, responsiveness and continuous improvement."
+    ],
+    "highlights": {
+      "development": "In development",
+      "opportunities": "Open to internship/junior roles",
+      "focus": "Focused on C# and Python",
+      "data": "Interested in Cloud and Data",
+      "web": "Practical web project foundation"
+    }
+  },
+  "Skills": {
+    "eyebrow": "Knowledge",
+    "title": "Technologies that are part of my journey.",
+    "description": "Honest levels based on practical contact and my current learning stage. The goal is to show direction, not claim absolute mastery.",
+    "level": "Level {level} of 5",
+    "badges": {"focus": "Focus", "studying": "Studying", "complementary": "Complementary", "practice": "Practice"},
+    "groups": {
+      "main": {"title": "Main focus", "eyebrow": "Foundation in progress"},
+      "data": {"title": "Data and databases", "eyebrow": "Queries and processing"},
+      "web": {"title": "Complementary web", "eyebrow": "Interfaces and products"},
+      "tools": {"title": "Tools", "eyebrow": "Workflow"}
+    },
+    "descriptions": {
+      "csharp": "Logic, object-oriented programming and practical applications.",
+      "dotnet": "API fundamentals and the .NET ecosystem.",
+      "python": "Automation, data and scripts for solving problems.",
+      "sql": "Queries, modeling and data manipulation.",
+      "cloud": "Deployment, hosting, DNS and cloud services.",
+      "dataEngineering": "ETL, pipelines and data engineering fundamentals.",
+      "postgresql": "Modeling, queries and application integration.",
+      "supabase": "Database, authentication and back-end for projects.",
+      "sqlServer": "Academic experience and relational projects.",
+      "sqlite": "Local databases for studies and smaller applications.",
+      "pandas": "Initial data cleaning and exploration.",
+      "etl": "Extraction, transformation and standardization.",
+      "html": "Semantic and accessible structure.",
+      "css": "Responsive layouts, animations and design systems.",
+      "javascript": "Browser interactivity and logic.",
+      "typescript": "Typing and maintainability for web projects.",
+      "react": "Components, state and reusable interfaces.",
+      "nextjs": "App Router, rendering and deployment.",
+      "tailwind": "Consistent UI with agile development.",
+      "git": "Version control and change organization.",
+      "github": "Repositories, collaboration and publishing.",
+      "linux": "Terminal, environment and basic administration.",
+      "vercel": "Deployment and monitoring for web projects.",
+      "cloudflare": "Pages, Workers, DNS and domain configuration.",
+      "ai": "Support for learning, development and productivity."
+    }
+  },
+  "ClientProjects": {
+    "eyebrow": "Real deliveries",
+    "title": "Client projects",
+    "description": "A selection of real projects I developed for local businesses, combining interface design, responsiveness, content organization, WhatsApp, basic SEO and publishing.",
+    "real": "Real project",
+    "delivery": "Interface, content and publishing",
+    "view": "View website",
+    "projects": {
+      "bonatto": {
+        "category": "Clinic / Health",
+        "description": "Institutional website for a physiotherapy, Pilates, strength training and nutrition clinic in Palhoça, Brazil. The project organizes services, team, location, FAQ, WhatsApp and a clear patient experience.",
+        "highlights": ["Responsive institutional website", "Services and team", "WhatsApp CTA", "Location and FAQ", "Basic SEO", "Interactive discomfort map"],
+        "tags": ["Next.js", "Responsive", "Basic SEO", "WhatsApp"]
+      },
+      "wiethorn": {
+        "category": "Law / Institutional",
+        "description": "Institutional legal website for a law firm in Palhoça, Brazil, presenting the firm, practice areas, lawyers, pre-service flow, WhatsApp and responsible language for the legal sector.",
+        "highlights": ["Responsive institutional website", "Practice areas", "Pre-service flow", "WhatsApp CTA", "Informative legal content", "Basic SEO"],
+        "tags": ["Next.js", "TypeScript", "Tailwind CSS", "WhatsApp"]
+      }
+    }
+  },
+  "StudyProjects": {
+    "eyebrow": "Applied learning",
+    "title": "Study and practice projects",
+    "description": "Academic and personal projects used to strengthen logic, development, databases, automation and data processing.",
+    "github": "GitHub",
+    "demo": "Demo",
+    "projects": {
+      "dogfinder": {"title": "DogFinder", "category": "Web", "description": "Academic web platform for registering and finding missing dogs, with filters, animal registration and an adoption page.", "tags": ["HTML", "CSS", "JavaScript", "GitHub Pages"]},
+      "bookstore": {"title": "Bookstore System", "category": "SQL", "description": "Relational database project in SQL Server with tables, relationships, normalization and CRUD operations.", "tags": ["SQL Server", "Modeling", "CRUD"]},
+      "password": {"title": "Strong Password Validator", "category": "C#", "description": "C# application that validates passwords by minimum length, special characters, uppercase letters and numbers.", "tags": ["C#", "Logic", "Validation"]},
+      "csv": {"title": "CSV Cleaning", "category": "Data", "description": "Python project for cleaning, transforming and standardizing CSV files with Pandas.", "tags": ["Python", "Pandas", "CSV"]},
+      "queries": {"title": "SQL Queries", "category": "SQL", "description": "SQLite database and SQL queries to practice filtering, selection, organization and data manipulation.", "tags": ["SQLite", "SQL", "Data"]},
+      "api": {"title": "Data API", "category": "Data", "description": "Exchange-rate API consumption, response processing and structured CSV export.", "tags": ["Python", "API REST", "CSV"]},
+      "quality": {"title": "Data Validation", "category": "Data", "description": "Data quality report for identifying null values, inconsistencies and possible outliers.", "tags": ["Python", "Data Quality", "Analysis"]},
+      "etl": {"title": "ETL Pipeline", "category": "Data", "description": "Pipeline with extraction, transformation, loading and detailed execution logging.", "tags": ["Python", "ETL", "Pipeline"]}
+    }
+  },
+  "Learning": {
+    "eyebrow": "Continuous learning",
+    "title": "Different paths, consistent progress.",
+    "description": "Academic education, focused studies and practical experience organized by the role they play in my journey.",
+    "statuses": {"completed": "Completed", "ongoing": "In progress", "renew": "To renew", "evaluation": "Under consideration"},
+    "groups": {
+      "academic": {"eyebrow": "Formal foundation", "title": "Academic education", "description": "The structured path that supports my technical growth."},
+      "courses": {"eyebrow": "Focused study", "title": "Courses & Learning Paths", "description": "Content used to deepen specific technologies and fundamentals."},
+      "practice": {"eyebrow": "Applied learning", "title": "Practical experience", "description": "Knowledge gained by configuring, publishing and maintaining real projects."}
+    },
+    "items": {
+      "ads": {"title": "Systems Analysis and Development", "description": "Coursework completed; extension projects remain to be finalized."},
+      "dotnet": {"title": "Alura — .NET and C#", "description": "Learning path focused on C#, .NET and back-end development fundamentals."},
+      "python": {"title": "Alura — Python", "description": "Studies in Python, data analysis and automation."},
+      "pythonData": {"title": "Python for Data Analysis", "description": "Pandas, CSV, cleaning, organization and data manipulation."},
+      "dataScience": {"title": "Data Science", "description": "An area being considered for future specialization."},
+      "cloudDeploy": {"title": "Cloud and Deployment", "description": "Practical experience with deployment, hosting, DNS, Vercel and Cloudflare."}
+    }
+  },
+  "Contact": {
+    "eyebrow": "Contact",
+    "title": "Shall we talk?",
+    "description": "I am open to internship and junior opportunities, practical projects and connections in technology. My focus is to learn, contribute and grow responsibly.",
+    "email": "Email",
+    "resume": "Resume"
+  },
+  "Footer": {"text": "© 2026 João Buske", "site": "devbuske.com"}
+}

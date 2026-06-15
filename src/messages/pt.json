@@ -1,0 +1,183 @@
+{
+  "Metadata": {
+    "title": "João Buske | Desenvolvimento, Cloud e Dados",
+    "description": "Portfólio de João Buske, desenvolvedor em formação com foco em C#, Python, SQL, Cloud e Dados.",
+    "socialDescription": "Projetos, estudos e trajetória de um desenvolvedor em formação."
+  },
+  "Navigation": {
+    "aria": "Navegação principal",
+    "home": "Início",
+    "about": "Sobre",
+    "skills": "Skills",
+    "projects": "Projetos",
+    "courses": "Cursos",
+    "contact": "Contato",
+    "resume": "Currículo",
+    "downloadResume": "Baixar currículo",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu"
+  },
+  "Language": {
+    "label": "Selecionar idioma",
+    "pt": "Português",
+    "en": "English",
+    "es": "Español"
+  },
+  "Intro": {
+    "label": "João Buske · Portfólio",
+    "words": ["Aprendendo.", "Construindo.", "Evoluindo."]
+  },
+  "Hero": {
+    "availability": "Aberto a oportunidades de estágio e júnior",
+    "greeting": "Olá, eu sou",
+    "title": "João Vitor Buske",
+    "subtitle": "Desenvolvedor em formação, apaixonado por C#, Python, Cloud e Dados.",
+    "description": "Construindo uma base em software, SQL, Cloud e Engenharia de Dados. Também desenvolvo interfaces quando necessário, sempre aprendendo, praticando e evoluindo.",
+    "projects": "Ver projetos",
+    "resume": "Currículo",
+    "profile": "Perfil / 01",
+    "role": "Desenvolvedor em formação",
+    "status": "Em desenvolvimento",
+    "mindset": "Aprendendo fazendo, um projeto por vez.",
+    "location": "Brasil",
+    "opportunities": "Aberto a oportunidades",
+    "nextSection": "Ir para a próxima seção"
+  },
+  "Journey": {
+    "eyebrow": "De onde veio a curiosidade",
+    "title": "Minha história com tecnologia começou nos jogos.",
+    "description": "Antes de entender o que era programação, eu já explorava sistemas, configurações e scripts por curiosidade.",
+    "closing": "Não sei tudo, e nem quero passar essa imagem. Estou construindo uma base sólida e usando projetos práticos para aprender de verdade e descobrir o caminho profissional que faz mais sentido para mim.",
+    "items": {
+      "minecraft": {"title": "Minecraft", "subtitle": "Mods e servidores", "text": "Criar e editar mods, configurar servidores e testar possibilidades foi meu primeiro contato prático com lógica e sistemas."},
+      "roblox": {"title": "Roblox", "subtitle": "Primeiro contato com Lua", "text": "A curiosidade virou código quando comecei a entender scripts e como pequenas regras davam vida a experiências inteiras."},
+      "gta": {"title": "GTA V", "subtitle": "Scripts e curiosidade técnica", "text": "Explorar servidores e scripts ampliou meu interesse por automação, arquitetura e tudo que acontece por trás da interface."},
+      "now": {"title": "Agora", "subtitle": "Carreira em construção", "text": "Hoje estudo C#, Python, SQL, Cloud e Dados, usando projetos reais para aprender e descobrir onde posso gerar mais valor."}
+    }
+  },
+  "About": {
+    "eyebrow": "Sobre mim",
+    "title": "Curiosidade, prática e uma carreira sendo construída.",
+    "paragraphs": [
+      "Sou estudante de Análise e Desenvolvimento de Sistemas, com as matérias concluídas e pendência apenas dos projetos de extensão. Tenho interesse em software, back-end, cloud, dados e automações.",
+      "Minhas principais preferências hoje são C# e Python, mas estou aberto a uma oportunidade de estágio ou júnior que me ajude a evoluir e entender com mais clareza qual caminho seguir.",
+      "Também tenho prática com projetos web usando HTML, CSS e, de forma complementar, React, Next.js, TypeScript e Tailwind CSS. Já usei essa base para entregar sites institucionais a negócios locais, sempre com foco em clareza, responsividade e evolução contínua."
+    ],
+    "highlights": {
+      "development": "Em desenvolvimento",
+      "opportunities": "Aberto a estágio/júnior",
+      "focus": "Foco em C# e Python",
+      "data": "Interesse em Cloud e Dados",
+      "web": "Base prática com projetos web"
+    }
+  },
+  "Skills": {
+    "eyebrow": "Conhecimentos",
+    "title": "Tecnologias que fazem parte da minha jornada.",
+    "description": "Níveis honestos, baseados no contato prático e no momento atual de estudo. O objetivo aqui é mostrar direção, não prometer domínio absoluto.",
+    "level": "Nível {level} de 5",
+    "badges": {"focus": "Foco", "studying": "Estudando", "complementary": "Complementar", "practice": "Prática"},
+    "groups": {
+      "main": {"title": "Foco principal", "eyebrow": "Base em construção"},
+      "data": {"title": "Dados e banco", "eyebrow": "Consultas e tratamento"},
+      "web": {"title": "Web complementar", "eyebrow": "Interfaces e produtos"},
+      "tools": {"title": "Ferramentas", "eyebrow": "Fluxo de trabalho"}
+    },
+    "descriptions": {
+      "csharp": "Lógica, orientação a objetos e aplicações práticas.",
+      "dotnet": "Fundamentos de APIs e ecossistema .NET.",
+      "python": "Automações, dados e scripts para resolver problemas.",
+      "sql": "Consultas, modelagem e manipulação de dados.",
+      "cloud": "Deploy, hospedagem, DNS e serviços em nuvem.",
+      "dataEngineering": "ETL, pipelines e fundamentos da área.",
+      "postgresql": "Modelagem, consultas e integração com aplicações.",
+      "supabase": "Banco, autenticação e back-end para projetos.",
+      "sqlServer": "Experiência acadêmica e projetos relacionais.",
+      "sqlite": "Bancos locais para estudos e aplicações menores.",
+      "pandas": "Limpeza e exploração inicial de dados.",
+      "etl": "Extração, transformação e padronização.",
+      "html": "Estrutura semântica e acessível.",
+      "css": "Layouts responsivos, animações e design systems.",
+      "javascript": "Interatividade e lógica no navegador.",
+      "typescript": "Tipagem e manutenção de projetos web.",
+      "react": "Componentes, estados e interfaces reutilizáveis.",
+      "nextjs": "App Router, renderização e deploy.",
+      "tailwind": "UI consistente com desenvolvimento ágil.",
+      "git": "Versionamento e organização de mudanças.",
+      "github": "Repositórios, colaboração e publicação.",
+      "linux": "Terminal, ambiente e administração básica.",
+      "vercel": "Deploy e acompanhamento de projetos web.",
+      "cloudflare": "Pages, Workers, DNS e configuração de domínio.",
+      "ai": "Apoio ao estudo, desenvolvimento e produtividade."
+    }
+  },
+  "ClientProjects": {
+    "eyebrow": "Entregas reais",
+    "title": "Projetos para clientes",
+    "description": "Algumas entregas reais que desenvolvi para negócios locais, unindo interface, responsividade, organização de conteúdo, WhatsApp, SEO básico e publicação.",
+    "real": "Projeto real",
+    "delivery": "Interface, conteúdo e publicação",
+    "view": "Ver site",
+    "projects": {
+      "bonatto": {
+        "category": "Clínica / Saúde",
+        "description": "Site institucional para clínica de fisioterapia, Pilates, musculação e nutrição em Palhoça/SC. O projeto organiza serviços, equipe, localização, FAQ, WhatsApp e uma navegação clara para pacientes.",
+        "highlights": ["Site institucional responsivo", "Serviços e equipe", "CTA para WhatsApp", "Localização e FAQ", "SEO básico", "Mapa interativo de desconforto"],
+        "tags": ["Next.js", "Responsividade", "SEO básico", "WhatsApp"]
+      },
+      "wiethorn": {
+        "category": "Advocacia / Institucional",
+        "description": "Site institucional jurídico para escritório de advocacia em Palhoça/SC, com apresentação do escritório, áreas de atuação, advogados, pré-atendimento, WhatsApp e linguagem responsável para o segmento.",
+        "highlights": ["Site institucional responsivo", "Áreas de atuação", "Pré-atendimento", "CTA para WhatsApp", "Conteúdo jurídico informativo", "SEO básico"],
+        "tags": ["Next.js", "TypeScript", "Tailwind CSS", "WhatsApp"]
+      }
+    }
+  },
+  "StudyProjects": {
+    "eyebrow": "Estudo aplicado",
+    "title": "Projetos de estudo e prática",
+    "description": "Projetos acadêmicos e pessoais usados para consolidar lógica, desenvolvimento, bancos de dados, automação e tratamento de dados.",
+    "github": "GitHub",
+    "demo": "Demo",
+    "projects": {
+      "dogfinder": {"title": "DogFinder", "category": "Web", "description": "Plataforma web acadêmica para cadastro e busca de cães desaparecidos, com filtros, cadastro de animais e página de adoção.", "tags": ["HTML", "CSS", "JavaScript", "GitHub Pages"]},
+      "bookstore": {"title": "Sistema de Livraria", "category": "SQL", "description": "Projeto de banco de dados relacional no SQL Server, com tabelas, relacionamentos, normalização e operações CRUD.", "tags": ["SQL Server", "Modelagem", "CRUD"]},
+      "password": {"title": "Validador de Senhas Fortes", "category": "C#", "description": "Aplicação em C# para validar senhas por tamanho mínimo, caracteres especiais, letras maiúsculas e números.", "tags": ["C#", "Lógica", "Validação"]},
+      "csv": {"title": "Limpeza de CSV", "category": "Dados", "description": "Projeto em Python para limpeza, transformação e padronização de arquivos CSV utilizando Pandas.", "tags": ["Python", "Pandas", "CSV"]},
+      "queries": {"title": "Consultas SQL", "category": "SQL", "description": "Banco SQLite e consultas SQL para praticar filtros, seleção, organização e manipulação de dados.", "tags": ["SQLite", "SQL", "Dados"]},
+      "api": {"title": "API de Dados", "category": "Dados", "description": "Consumo de API de cotações, tratamento da resposta e exportação estruturada dos dados para CSV.", "tags": ["Python", "API REST", "CSV"]},
+      "quality": {"title": "Validação de Dados", "category": "Dados", "description": "Relatório de qualidade de dados para identificar valores nulos, inconsistências e possíveis outliers.", "tags": ["Python", "Qualidade de Dados", "Análise"]},
+      "etl": {"title": "Pipeline ETL", "category": "Dados", "description": "Pipeline com etapas de extração, transformação, carregamento e registro detalhado da execução.", "tags": ["Python", "ETL", "Pipeline"]}
+    }
+  },
+  "Learning": {
+    "eyebrow": "Formação contínua",
+    "title": "Diferentes caminhos, uma evolução consistente.",
+    "description": "Formação acadêmica, estudos direcionados e experiência prática organizados pelo papel que têm na minha jornada.",
+    "statuses": {"completed": "Concluído", "ongoing": "Em andamento", "renew": "A renovar", "evaluation": "Em avaliação"},
+    "groups": {
+      "academic": {"eyebrow": "Base formal", "title": "Formação acadêmica", "description": "O caminho estruturado que sustenta minha evolução técnica."},
+      "courses": {"eyebrow": "Estudo direcionado", "title": "Cursos & Trilhas", "description": "Conteúdos usados para aprofundar tecnologias e fundamentos específicos."},
+      "practice": {"eyebrow": "Aprendizado aplicado", "title": "Experiência prática", "description": "Conhecimento adquirido configurando, publicando e mantendo projetos reais."}
+    },
+    "items": {
+      "ads": {"title": "Análise e Desenvolvimento de Sistemas", "description": "Matérias concluídas; pendente finalização dos projetos de extensão."},
+      "dotnet": {"title": "Alura — .NET e C#", "description": "Trilha voltada a C#, .NET e fundamentos de desenvolvimento back-end."},
+      "python": {"title": "Alura — Python", "description": "Estudos em Python, análise de dados e automações."},
+      "pythonData": {"title": "Python para Análise de Dados", "description": "Pandas, CSV, limpeza, organização e manipulação de dados."},
+      "dataScience": {"title": "Ciência de Dados", "description": "Área sendo considerada para aprofundamento futuro."},
+      "cloudDeploy": {"title": "Cloud e Deploy", "description": "Prática com deploy, hospedagem, DNS, Vercel e Cloudflare."}
+    }
+  },
+  "Contact": {
+    "eyebrow": "Contato",
+    "title": "Vamos conversar?",
+    "description": "Estou aberto a oportunidades de estágio, júnior, projetos práticos e conexões na área de tecnologia. Meu foco é aprender, contribuir e evoluir com responsabilidade.",
+    "email": "E-mail",
+    "resume": "Currículo"
+  },
+  "Footer": {
+    "text": "© 2026 João Buske",
+    "site": "devbuske.com"
+  }
+}

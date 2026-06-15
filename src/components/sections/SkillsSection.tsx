@@ -2,6 +2,7 @@
 
 import { motion } from "motion/react";
 import { Braces, CloudCog, Code2, Database, Wrench } from "lucide-react";
+import { useTranslations } from "next-intl";
 import { GlassCard } from "@/components/ui/GlassCard";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { skillGroups } from "@/data/skills";
@@ -9,28 +10,30 @@ import { skillGroups } from "@/data/skills";
 const groupIcons = [Code2, Database, Braces, Wrench];
 
 const badgeColor = {
-  Foco: "border-blue-400/15 bg-blue-400/[0.08] text-blue-200",
-  Estudando: "border-amber-400/15 bg-amber-400/[0.07] text-amber-200",
-  Complementar: "border-purple-400/15 bg-purple-400/[0.07] text-purple-200",
-  Prática: "border-emerald-400/15 bg-emerald-400/[0.07] text-emerald-200",
+  focus: "border-blue-400/15 bg-blue-400/[0.08] text-blue-200",
+  studying: "border-amber-400/15 bg-amber-400/[0.07] text-amber-200",
+  complementary: "border-purple-400/15 bg-purple-400/[0.07] text-purple-200",
+  practice: "border-emerald-400/15 bg-emerald-400/[0.07] text-emerald-200",
 };
 
 export function SkillsSection() {
+  const t = useTranslations("Skills");
+
   return (
     <section id="skills" className="section-atmosphere section-atmosphere-slate relative py-24 sm:py-32">
       <div className="absolute inset-x-0 top-1/3 -z-10 h-80 bg-blue-600/[0.035] blur-3xl" />
       <div className="section-shell">
         <SectionHeader
-          eyebrow="Conhecimentos"
-          title="Tecnologias que fazem parte da minha jornada."
-          description="Níveis honestos, baseados no contato prático e no momento atual de estudo. O objetivo aqui é mostrar direção, não prometer domínio absoluto."
+          eyebrow={t("eyebrow")}
+          title={t("title")}
+          description={t("description")}
         />
 
         <div className="space-y-12">
           {skillGroups.map((group, groupIndex) => {
             const GroupIcon = groupIcons[groupIndex] ?? CloudCog;
             return (
-              <div key={group.title}>
+              <div key={group.id}>
                 <motion.div
                   initial={{ opacity: 0, x: -18 }}
                   whileInView={{ opacity: 1, x: 0 }}
@@ -42,9 +45,9 @@ export function SkillsSection() {
                   </span>
                   <div>
                     <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-slate-600">
-                      {group.eyebrow}
+                      {t(`groups.${group.id}.eyebrow`)}
                     </p>
-                    <h3 className="text-lg font-semibold text-slate-100">{group.title}</h3>
+                    <h3 className="text-lg font-semibold text-slate-100">{t(`groups.${group.id}.title`)}</h3>
                   </div>
                 </motion.div>
 
@@ -74,14 +77,14 @@ export function SkillsSection() {
                           <span
                             className={`rounded-full border px-2.5 py-1 text-[10px] font-medium ${badgeColor[skill.badge]}`}
                           >
-                            {skill.badge}
+                            {t(`badges.${skill.badge}`)}
                           </span>
                         </div>
                         <h4 className="mt-5 font-semibold text-slate-100">{skill.name}</h4>
                         <p className="mt-2 min-h-10 text-sm leading-5 text-slate-500">
-                          {skill.description}
+                          {t(`descriptions.${skill.id}`)}
                         </p>
-                        <div className="mt-5 flex items-center gap-1.5" aria-label={`Nível ${skill.level} de 5`}>
+                        <div className="mt-5 flex items-center gap-1.5" aria-label={t("level", { level: skill.level })}>
                           {[1, 2, 3, 4, 5].map((level) => (
                             <span
                               key={level}

@@ -9,10 +9,10 @@ export const links = {
 };
 
 export const navigation = [
-  { label: "Início", href: "#inicio" },
-  { label: "Sobre", href: "#sobre" },
-  { label: "Skills", href: "#skills" },
-  { label: "Projetos", href: "#projetos" },
-  { label: "Cursos", href: "#cursos" },
-  { label: "Contato", href: "#contato" },
-];
+  { id: "home", href: "#inicio" },
+  { id: "about", href: "#sobre" },
+  { id: "skills", href: "#skills" },
+  { id: "projects", href: "#projetos" },
+  { id: "courses", href: "#cursos" },
+  { id: "contact", href: "#contato" },
+] as const;

@@ -1,12 +1,14 @@
 "use client";
 
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
-
-const words = ["Aprendendo.", "Construindo.", "Evoluindo."];
 
 export function IntroLoader() {
   const reduceMotion = useReducedMotion();
+  const t = useTranslations("Intro");
+  const words = t.raw("words") as string[];
+  const wordCount = words.length;
   const [visible, setVisible] = useState(false);
   const [wordIndex, setWordIndex] = useState(0);
 
@@ -23,7 +25,7 @@ export function IntroLoader() {
 
     const showTimer = window.setTimeout(() => setVisible(true), 0);
     const wordTimer = window.setInterval(() => {
-      setWordIndex((current) => Math.min(current + 1, words.length - 1));
+      setWordIndex((current) => Math.min(current + 1, wordCount - 1));
     }, 560);
     const exitTimer = window.setTimeout(() => {
       setVisible(false);
@@ -37,7 +39,7 @@ export function IntroLoader() {
       window.clearTimeout(exitTimer);
       document.documentElement.classList.remove("intro-active");
     };
-  }, [reduceMotion]);
+  }, [reduceMotion, wordCount]);
 
   return (
     <AnimatePresence>
@@ -52,7 +54,7 @@ export function IntroLoader() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(37,99,235,0.15),transparent_38%)]" />
           <div className="relative w-full max-w-sm px-8">
             <p className="mb-5 font-mono text-[10px] uppercase tracking-[0.36em] text-blue-300/60">
-              João Buske · Portfolio
+              {t("label")}
             </p>
             <div className="h-16 overflow-hidden">
               <AnimatePresence mode="wait">

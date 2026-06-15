@@ -14,6 +14,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
+import { useTranslations } from "next-intl";
 import { useLayoutEffect, useRef, useState } from "react";
 import { AnimatedText } from "@/components/ui/AnimatedText";
 import { GlassCard } from "@/components/ui/GlassCard";
@@ -23,6 +24,7 @@ import { heroBadges, profile } from "@/data/content";
 import { links } from "@/data/links";
 
 export function HeroSection() {
+  const t = useTranslations("Hero");
   const root = useRef<HTMLElement>(null);
   const orbit = useRef<HTMLDivElement>(null);
   const reduceMotion = useReducedMotion();
@@ -77,14 +79,14 @@ export function HeroSection() {
               <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-400 opacity-60" />
               <span className="relative inline-flex size-2 rounded-full bg-emerald-400" />
             </span>
-            Aberto a oportunidades de estágio e júnior
+            {t("availability")}
           </motion.div>
 
           <p className="mb-3 font-mono text-xs uppercase tracking-[0.26em] text-blue-300">
-            Olá, eu sou
+            {t("greeting")}
           </p>
           <h1 className="text-gradient text-balance text-5xl font-semibold leading-[0.98] tracking-[-0.06em] sm:text-7xl lg:text-[5.4rem]">
-            <AnimatedText text="João Vitor Buske" />
+            <AnimatedText text={t("title")} />
           </h1>
           <motion.h2
             initial={reduceMotion ? false : { opacity: 0, y: 20, filter: "blur(8px)" }}
@@ -92,8 +94,7 @@ export function HeroSection() {
             transition={{ duration: 0.75, delay: 0.55 }}
             className="mt-7 max-w-2xl text-balance text-xl font-medium leading-8 text-slate-200 sm:text-2xl"
           >
-            Desenvolvedor em formação, apaixonado por{" "}
-            <span className="text-blue-300">C#, Python, Cloud e Dados.</span>
+            {t("subtitle")}
           </motion.h2>
           <motion.p
             initial={reduceMotion ? false : { opacity: 0, y: 16 }}
@@ -101,9 +102,7 @@ export function HeroSection() {
             transition={{ duration: 0.7, delay: 0.7 }}
             className="mt-5 max-w-2xl text-pretty text-base leading-7 text-muted sm:text-lg"
           >
-            Construindo uma base em software, SQL, Cloud e Engenharia de Dados.
-            Também desenvolvo interfaces quando necessário, sempre aprendendo,
-            praticando e evoluindo.
+            {t("description")}
           </motion.p>
 
           <motion.div
@@ -135,14 +134,14 @@ export function HeroSection() {
             className="mt-9 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap"
           >
             <MagneticButton href="#projetos" className="w-full bg-blue-500 text-white hover:bg-blue-400 sm:w-auto">
-              Ver projetos <ArrowRight size={16} />
+              {t("projects")} <ArrowRight size={16} />
             </MagneticButton>
             <MagneticButton
               href={links.resume}
               download
               className="w-full border border-white/10 bg-white/[0.045] text-slate-200 hover:bg-white/[0.09] sm:w-auto"
             >
-              <Download size={16} /> Currículo
+              <Download size={16} /> {t("resume")}
             </MagneticButton>
             <MagneticButton
               href={links.github}
@@ -189,7 +188,7 @@ export function HeroSection() {
                     <div className="absolute inset-0 bg-[linear-gradient(115deg,transparent_25%,rgba(96,165,250,0.09)_50%,transparent_75%)]" />
                     <div className="absolute inset-x-5 top-5 flex items-center justify-between">
                       <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-blue-200/50">
-                        Profile / 01
+                        {t("profile")}
                       </span>
                       <span className="size-2 rounded-full bg-emerald-400 shadow-[0_0_14px_rgba(52,211,153,0.8)]" />
                     </div>
@@ -198,7 +197,7 @@ export function HeroSection() {
                     </span>
                     <div className="absolute inset-x-5 bottom-5">
                       <p className="text-lg font-semibold text-white">João Buske</p>
-                      <p className="mt-1 text-sm text-slate-400">Desenvolvedor em formação</p>
+                      <p className="mt-1 text-sm text-slate-400">{t("role")}</p>
                     </div>
                   </div>
                 )}
@@ -218,7 +217,7 @@ export function HeroSection() {
               <div className="mt-5 space-y-2 font-mono text-[11px] leading-5">
                 <p><span className="text-purple-300">const</span> <span className="text-blue-300">focus</span> = [</p>
                 <p className="pl-3 text-amber-200">&quot;C#&quot;, &quot;Python&quot;,</p>
-                <p className="pl-3 text-amber-200">&quot;Cloud&quot;, &quot;Dados&quot;</p>
+                <p className="pl-3 text-amber-200">&quot;Cloud&quot;, &quot;Data&quot;</p>
                 <p>];</p>
               </div>
             </GlassCard>
@@ -227,13 +226,13 @@ export function HeroSection() {
               <div className="flex items-start gap-3">
                 <Sparkles className="mt-0.5 shrink-0 text-cyan-300" size={17} />
                 <div>
-                  <p className="text-sm font-medium text-slate-100">{profile.status}</p>
-                  <p className="mt-1 text-xs leading-5 text-slate-500">Aprendendo fazendo, um projeto por vez.</p>
+                  <p className="text-sm font-medium text-slate-100">{t("status")}</p>
+                  <p className="mt-1 text-xs leading-5 text-slate-500">{t("mindset")}</p>
                 </div>
               </div>
               <div className="mt-4 flex items-center gap-2 border-t border-white/[0.06] pt-4 text-xs text-slate-500">
                 <MapPin size={13} className="text-blue-300" />
-                {profile.location}
+                {t("location")}
               </div>
             </GlassCard>
           </motion.div>
@@ -245,14 +244,14 @@ export function HeroSection() {
             className="absolute -right-3 top-1/2 hidden -translate-y-1/2 rounded-full border border-emerald-300/15 bg-[#09130f]/90 px-3 py-2 text-[10px] font-medium text-emerald-200 shadow-xl backdrop-blur-md xl:flex xl:items-center xl:gap-2"
           >
             <span className="size-1.5 rounded-full bg-emerald-400" />
-            Aberto a oportunidades
+            {t("opportunities")}
           </motion.div>
         </div>
       </div>
 
       <a
         href="#jornada"
-        aria-label="Ir para a próxima seção"
+        aria-label={t("nextSection")}
         className="absolute bottom-7 left-1/2 hidden -translate-x-1/2 animate-bounce text-slate-600 sm:block"
       >
         <ArrowDown size={20} />
