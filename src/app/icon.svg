@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="jb" x1="10" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8fafc"/>
+      <stop offset=".48" stop-color="#93c5fd"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <path
+    d="M24 11v28c0 8-4.8 13-12.5 13H8v-7h3c3.4 0 5-2.1 5-6V11h8Z"
+    fill="url(#jb)"
+  />
+  <path
+    d="M29 11h14.5C51 11 56 15 56 21.3c0 4-2.1 7.1-5.8 8.8C54.7 31.6 57 35 57 39.7 57 47.4 51.5 52 42.5 52H29V11Zm8 6.8v9.1h6c3.2 0 5-1.7 5-4.6 0-2.8-1.8-4.5-5-4.5h-6Zm0 15.5v11.9h6.2c3.8 0 5.8-2.1 5.8-6 0-3.8-2-5.9-5.8-5.9H37Z"
+    fill="url(#jb)"
+  />
+</svg>
